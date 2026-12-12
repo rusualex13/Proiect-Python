@@ -1,0 +1,19 @@
+Un script de monitorizare în Python care verifică în mod continuu disponibilitatea site-urilor web, pe baza intrărilor dintr-un fișier numit `sites.txt`.
+Fiecare linie din fișier respectă formatul: URL IMPORTANȚĂ, unde IMPORTANȚĂ ∈ {INFO, WARNING, CRITICAL}.
+Afișarea utilizează culori: verde pentru site-urile accesibile, albastru/galben/roșu pentru cele inaccesibile (în funcție de nivelul INFO/WARNING/CRITICAL) și alb pentru orice alte mesaje.
+
+Etapa 1 – Analiza fișierului și verificarea de bază a site-urilor
+Implementați un script Python care încarcă fișierul `sites.txt`, analizează perechile URL–IMPORTANȚĂ și verifică accesibilitatea într-o buclă, afișând starea cu ajutorul culorilor.
+
+Analizarea fișierului și validarea intrărilor
+Efectuarea periodică a comenzii „ping” către URL-uri
+Afișarea disponibilității folosind coduri de culori
+Rezultat funcțional: Scriptul citește corect datele de intrare și afișează în timp real starea colorată a tuturor site-urilor.
+
+Etapa 2 – Filtrarea și intervalele configurabile
+Adăugați suport pentru opțiuni în linia de comandă (CLI), permițând filtrarea după nivelul de IMPORTANȚĂ și setarea intervalului de verificare; ambele setări trebuie aplicate buclei de monitorizare continuă.
+
+Adăugarea argumentelor CLI pentru interval
+Adăugarea filtrării CLI în funcție de nivelul de IMPORTANȚĂ
+Aplicarea setărilor în logica de monitorizare
+Rezultat funcțional: Scriptul monitorizează doar categoriile selectate, la intervalul de timp ales.

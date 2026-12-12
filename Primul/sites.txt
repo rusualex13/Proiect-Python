@@ -1,0 +1,3 @@
+google.com INFO
+https://youtube.com WARNING
+site-care-nu-exista-12345.com CRITICAL
